@@ -6,7 +6,8 @@ Table of Contents
 
 • Navigated the file system using pwd, ls, and cd • Viewed and edited files using cat, less, and nano • Managed permissions and ownership using chmod and chown • Installed and removed packages using apt • Configured networking settings using ip and ifconfig • Scanned for open ports using nmap • Captured packets using wireshark and tcpdump • Accessed remote systems using ssh and scp • Inspected processes and system resources using top and htop • Searched for text patterns using grep and find • Compressed and archived files using tar and zip • Encrypted and decrypted files using openssl
 
-Demo Video Watch our demo video on LinkedIn to see these tasks in action: https://www.linkedin.com/posts/kotturi-karthik-a63755365_i-successfully-set-up-a-kali-linux-virtual-activity-7376105228158537728-RjuA?utm_source=share&utm_medium=member_android&rcm=ACoAAFqzoKsBgvy5RcVmS1QshWD_6K5Je_f7Tdg
+Demo Video Watch our demo video on LinkedIn to see these tasks in action: 
+https://www.linkedin.com/posts/bhanu-prakash-valiveti-a3252333b_i-successfully-set-up-a-kali-linux-virtual-activity-7384985634236715008-PAVB?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAAFVUKAYBXLsSP2ok9JL1Z5gS1zeNtVWE7qA&utm_campaign=copy_link
 
 Getting Started To try out these tasks yourself, follow these steps:
 
